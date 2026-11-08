@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,50:1e3a8a,100:06b6d4&text=Yuki-M0906&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Self-contained%20tools%20for%20network%20%26%20IT%20operations%20%E2%80%94%20and%20a%20browser%20arcade&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Yuki-M0906" />
+<img src="assets/banner.svg" width="100%" alt="Yuki-M0906" />
 
 *English first · 日本語は後半にあります*
 
@@ -127,4 +127,4 @@
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:06b6d4,50:1e3a8a,100:0f172a&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="" />

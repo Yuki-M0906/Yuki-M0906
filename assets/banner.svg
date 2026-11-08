@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Yuki-M0906">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#15295e"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#f0abfc"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.85" cy="0.2" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.1" cy="0.9" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.06"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="260" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <rect width="1200" height="260" fill="url(#grid)"/>
+    <rect width="1200" height="260" fill="url(#glow1)"/>
+    <rect width="1200" height="260" fill="url(#glow2)"/>
+    <g fill="none" stroke="#ffffff" stroke-opacity="0.12">
+      <circle cx="1010" cy="130" r="150"/>
+      <circle cx="1010" cy="130" r="110"/>
+      <circle cx="1010" cy="130" r="70"/>
+    </g>
+    <path d="M0 220 C 200 180, 300 250, 520 215 S 900 170, 1200 225 V 260 H 0 Z" fill="#ffffff" fill-opacity="0.05"/>
+    <rect x="72" y="74" width="6" height="110" rx="3" fill="url(#accent)"/>
+    <text x="100" y="118" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#ffffff" letter-spacing="1">Yuki-M0906</text>
+    <text x="102" y="156" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" fill="#c7d2fe">Self-contained tools for network &amp; IT operations — and a browser arcade</text>
+    <text x="102" y="184" font-family="Segoe UI, Hiragino Kaku Gothic ProN, Meiryo, sans-serif" font-size="15" fill="#93c5fd" fill-opacity="0.9">ネットワーク・IT 運用のための小さく完結したツールと、ブラウザだけで動くアーケードゲーム</text>
+    <g font-family="Consolas, Menlo, monospace" font-size="12" fill="#22d3ee" fill-opacity="0.8">
+      <text x="860" y="60">local-first</text>
+      <text x="1030" y="60">bilingual</text>
+      <text x="930" y="222">browser-only</text>
+    </g>
+  </g>
+</svg>
